@@ -1,0 +1,14 @@
+[
+  { "eventCode": "VWB-SYD-2027", "ticketType": "Platinum",  "section": "FLOOR-A", "rows": ["A", "B", "C", "D"], "seatsPerRow": 20 },
+  { "eventCode": "VWB-SYD-2027", "ticketType": "A Reserve", "section": "101",     "rows": ["A", "B", "C", "D", "E", "F", "G", "H"], "seatsPerRow": 25 },
+  { "eventCode": "VWB-SYD-2027", "ticketType": "A Reserve", "section": "102",     "rows": ["A", "B", "C", "D", "E", "F", "G", "H"], "seatsPerRow": 25 },
+  { "eventCode": "VWB-SYD-2027", "ticketType": "B Reserve", "section": "201",     "rows": ["A", "B", "C", "D", "E", "F", "G", "H", "J", "K"], "seatsPerRow": 30 },
+
+  { "eventCode": "CSS-BNE-2027", "ticketType": "Stalls",    "section": "STALLS",  "rows": ["A", "B", "C", "D", "E", "F", "G", "H", "J", "K", "L", "M"], "seatsPerRow": 24 },
+  { "eventCode": "CSS-BNE-2027", "ticketType": "Balcony",   "section": "BALCONY", "rows": ["A", "B", "C", "D", "E", "F"], "seatsPerRow": 20 },
+
+  { "eventCode": "NGL-MEL-2027", "ticketType": "Floor",     "section": "FLOOR",   "rows": ["A", "B", "C", "D", "E", "F", "G", "H", "J", "K"], "seatsPerRow": 30 },
+  { "eventCode": "NGL-MEL-2027", "ticketType": "Tier 1",    "section": "T1",      "rows": ["A", "B", "C", "D", "E", "F"], "seatsPerRow": 28 },
+
+  { "eventCode": "LNC-PER-2026", "ticketType": "General",   "section": "ROOM",    "rows": ["A", "B", "C"], "seatsPerRow": 8 }
+]

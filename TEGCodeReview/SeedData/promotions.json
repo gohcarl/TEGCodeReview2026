@@ -1,0 +1,26 @@
+[
+  {
+    "code": "FANCLUB20",
+    "percentOff": 20,
+    "eventCode": "VWB-SYD-2027",
+    "validFromUtc": "2026-11-01T00:00:00Z",
+    "validToUtc": "2027-03-01T00:00:00Z",
+    "isActive": true
+  },
+  {
+    "code": "PROMS10",
+    "percentOff": 10,
+    "eventCode": "CSS-BNE-2027",
+    "validFromUtc": "2026-09-01T00:00:00Z",
+    "validToUtc": "2027-01-20T00:00:00Z",
+    "isActive": true
+  },
+  {
+    "code": "WINTER15",
+    "percentOff": 15,
+    "eventCode": null,
+    "validFromUtc": "2026-06-01T00:00:00Z",
+    "validToUtc": "2026-08-31T00:00:00Z",
+    "isActive": true
+  }
+]

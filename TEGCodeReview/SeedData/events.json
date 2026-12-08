@@ -1,0 +1,50 @@
+[
+  {
+    "code": "VWB-SYD-2027",
+    "name": "The Velvet Wombats - Burrow Tour 2027",
+    "venue": "Harbourside Arena, Sydney",
+    "startsAtUtc": "2027-03-12T09:00:00Z",
+    "onSaleAtUtc": "2026-11-30T23:00:00Z",
+    "maxTicketsPerBasket": 8,
+    "ticketTypes": [
+      { "name": "Platinum", "price": 289.90 },
+      { "name": "A Reserve", "price": 169.90 },
+      { "name": "B Reserve", "price": 119.90 }
+    ]
+  },
+  {
+    "code": "CSS-BNE-2027",
+    "name": "Coral Sea Symphony - Summer Proms",
+    "venue": "Riverbank Concert Hall, Brisbane",
+    "startsAtUtc": "2027-01-23T09:00:00Z",
+    "onSaleAtUtc": "2026-09-01T00:00:00Z",
+    "maxTicketsPerBasket": 10,
+    "ticketTypes": [
+      { "name": "Stalls", "price": 95.00 },
+      { "name": "Balcony", "price": 69.00 }
+    ]
+  },
+  {
+    "code": "NGL-MEL-2027",
+    "name": "Neon Galah - Live at the Pavilion",
+    "venue": "Docklands Pavilion, Melbourne",
+    "startsAtUtc": "2027-05-21T10:00:00Z",
+    "onSaleAtUtc": "2027-02-02T23:00:00Z",
+    "maxTicketsPerBasket": 6,
+    "ticketTypes": [
+      { "name": "Floor", "price": 139.90 },
+      { "name": "Tier 1", "price": 109.90 }
+    ]
+  },
+  {
+    "code": "LNC-PER-2026",
+    "name": "Late Night Comedy Showcase",
+    "venue": "The Laneway Room, Perth",
+    "startsAtUtc": "2026-12-18T12:00:00Z",
+    "onSaleAtUtc": "2026-10-15T01:00:00Z",
+    "maxTicketsPerBasket": 4,
+    "ticketTypes": [
+      { "name": "General", "price": 45.00 }
+    ]
+  }
+]

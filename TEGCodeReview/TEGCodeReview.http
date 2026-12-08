@@ -1,0 +1,14 @@
+@baseUrl = http://localhost:5246
+@basketId = 3f2c9a52-6a1e-4b8e-9a0d-1f2e3d4c5b6a
+
+### Hold two A Reserve seats for The Velvet Wombats (event 1, ticket type 2)
+POST {{baseUrl}}/api/v1/baskets/{{basketId}}/holds
+Content-Type: application/json
+
+{
+  "eventId": 1,
+  "ticketTypeId": 2,
+  "quantity": 2,
+  "customerEmail": "test.patron@example.com",
+  "promoCode": "FANCLUB20"
+}
