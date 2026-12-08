@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TEGCodeReview/TEGCodeReview.csproj" />
+  <Project Path="TEGCodeReview.Tests/TEGCodeReview.Tests.csproj" />
+</Solution>
