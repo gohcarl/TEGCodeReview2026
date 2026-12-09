@@ -34,7 +34,6 @@ public sealed class PricingService : IPricingService
             return null;
         }
 
-        // Problem - SQL injection
         // Promo codes are case-insensitive, which needs the NOCASE collation on SQLite.
         var sql = $"SELECT * FROM DiscountRules WHERE Code = '@code' COLLATE NOCASE AND IsActive = 1";
         
@@ -69,7 +68,6 @@ public sealed class PricingService : IPricingService
     private TicketTypeSnapshot GetTicketType(int eventId, int ticketTypeId)
     {
         // Event details are almost always cached, so take the synchronous fast path when we can.
-        // Problem - don't force task execution immediately
         var pending = _events.GetEventAsync(eventId);
         var snapshot = pending.IsCompletedSuccessfully
             ? pending.Result
